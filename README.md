@@ -1,1 +1,17 @@
-https://kamaleshhprojects-kamalesh-3d-portfoli.editor.wix.com/edit/od/26aaf4bb-ecc9-4d7f-9d9a-a2bb896921e1?metaSiteId=478b22b6-b7a5-4a6e-95ae-ef1aceb18bec
+# Kamalesh Portfolio
+
+🚀 Futuristic Developer Portfolio
+
+## Live Website
+https://kamaleshhprojects.wixsite.com/kamalesh-3d-portfoli
+
+## Skills
+- React
+- Three.js
+- Python
+- Java
+- AI
+- Full Stack Development
+
+## About Me
+BCA student passionate about futuristic UI/UX, 3D web experiences, AI, and modern software development.
